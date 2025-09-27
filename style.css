@@ -1,0 +1,200 @@
+
+:root {
+    --brand-primary: #F97316;
+    --brand-secondary: #4B5563;
+    --brand-accent: #CBD5E0;
+    --brand-bg: #FFFFFF;
+    --brand-text: #1A202C;
+    --brand-text-on-primary: #000000;
+    --brand-text-on-secondary: #000000;
+    --brand-font-heading: Montserrat, sans-serif;
+    --brand-font-body: Open Sans, sans-serif;
+    --brand-rounded: 8px;
+    --brand-spacing: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--brand-font-body);
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--brand-font-heading);
+    line-height: 1.2;
+    margin-bottom: calc(var(--brand-spacing) * 0.75);
+}
+
+p {
+    margin-bottom: var(--brand-spacing);
+    max-width: 75ch;
+}
+
+a {
+    color: var(--brand-primary);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--brand-spacing);
+    padding-right: var(--brand-spacing);
+}
+
+.cta-button {
+    background-color: var(--brand-primary);
+    color: var(--brand-text-on-primary);
+    padding: 10px 20px;
+    border-radius: var(--brand-rounded);
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+.cta-button:hover {
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+
+/* Header */
+.site-header {
+    padding: var(--brand-spacing) 0;
+    background-color: rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header .logo-link {
+    font-family: var(--brand-font-heading);
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--brand-text);
+}
+.site-header .logo-link:hover { text-decoration: none; }
+.site-header .logo-link img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}
+
+.site-header nav a {
+    color: var(--brand-text);
+    opacity: 0.8;
+    margin-left: var(--brand-spacing);
+    text-transform: capitalize;
+}
+.site-header nav a:hover {
+    opacity: 1;
+    text-decoration: none;
+}
+
+/* Footer */
+.site-footer {
+    background-color: rgba(0,0,0,0.2);
+    padding: calc(var(--brand-spacing) * 2) 0;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Sections */
+.section {
+    padding: calc(var(--brand-spacing) * 4) 0;
+}
+.section.bg-alt {
+    background-color: rgba(0,0,0,0.05);
+}
+.section-hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: calc(var(--brand-spacing) * 4) 0;
+    position: relative;
+    color: #fff;
+    overflow: hidden;
+}
+.section-hero .background-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+.section-hero .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+    z-index: -1;
+}
+.section-hero h1 {
+    font-size: 3.5rem;
+}
+.section-hero p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    margin-left: auto;
+    margin-right: auto;
+}
+.section-hero .cta-button {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    margin-top: calc(var(--brand-spacing) * 1.5);
+}
+
+.section-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: calc(var(--brand-spacing) * 3);
+    align-items: center;
+}
+@media (min-width: 768px) {
+    .section-split {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.section-split img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--brand-rounded);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    object-fit: cover;
+    aspect-ratio: 16/9;
+}
+
+.section-centered {
+    text-align: center;
+}
+.section-centered p {
+    margin-left: auto;
+    margin-right: auto;
+}
+    
